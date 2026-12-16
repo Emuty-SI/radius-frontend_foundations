@@ -1,0 +1,58 @@
+/* 1. Page shell grid */
+.page {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: var(--space-md);
+  grid-template-areas:
+    "header header"
+    "main sidebar"
+    "footer footer";
+}
+
+.page__header {
+  grid-area: header;
+}
+
+.page__main {
+  grid-area: main;
+}
+
+.page__sidebar {
+  grid-area: sidebar;
+}
+
+.page__footer {
+  grid-area: footer;
+}
+
+/* 2. Nav flexbox */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+/* 3. Form flexbox and actions */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.form__actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.form__actions .button {
+  flex: 1;
+}
+
+/* 5. Cards grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
