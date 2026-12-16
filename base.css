@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  line-height: 1.6;
+  background: #f7f7fb;
+  color: #222;
+}
+
+#about {
+  padding: 1rem 0;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  margin-bottom: 1rem;
+  background: #ffffff;
+}
+
+.card p {
+  margin: 0;
+  color: #555;
+}
+
+.page__header,
+.page__main,
+.page__sidebar,
+.page__footer {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  background: #ffffff;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav__link {
+  color: #1a4fd6;
+  text-decoration: none;
+}
+
+.nav__link:hover,
+.nav__link:focus {
+  text-decoration: underline;
+}
+
+.schedule {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule caption {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.schedule th,
+.schedule td {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 420px;
+}
+
+.form input,
+.form select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+.button {
+  padding: 0.6rem 1rem;
+  margin-top: 0.5rem;
+  border: none;
+  background: #1a4fd6;
+  color: #fff;
+  cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+  background: #143da8;
+}
