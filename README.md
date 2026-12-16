@@ -1,5 +1,5 @@
-# Task 2 — Colors, Typography and Styling Architecture
+# Task 3 — Positioning and Interactive States
 
-Difference between em and rem: em is relative to the font size of its parent or current element, while rem is always relative to the root html element's font size.
+**Why the card needs position: relative for the badge:** It makes the card the positioned containing block for the absolutely positioned .card\_\_badge, so the badge stays anchored to the card's top-right corner instead of the page.
 
-Why tokens are named by role (--color-primary) and not by value: Naming tokens by role keeps the design system semantic and easy to maintain, so the actual color value can be changed in one place without editing every CSS file.
+**Why the required attribute is still needed next to the ::after asterisk:** The ::after asterisk is only a visual CSS marker, while the HTML required attribute is still required to enforce browser validation and tell assistive technologies that the field must be filled.
