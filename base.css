@@ -4,52 +4,64 @@
 
 body {
   margin: 0;
-  padding: 1rem;
-  font-family:
-    system-ui,
-    -apple-system,
-    "Segoe UI",
-    Arial,
-    sans-serif;
+  padding: var(--space-md);
+  font-family: "Poppins", system-ui, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
   line-height: 1.6;
-  background: #f7f7fb;
-  color: #222;
+  letter-spacing: 0.02em;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+p {
+  font-size: 1rem;
 }
 
 #about {
-  padding: 1rem 0;
-}
-
-.card {
-  padding: 1rem;
-  border: 1px solid #ddd;
-  margin-bottom: 1rem;
-  background: #ffffff;
-}
-
-.card p {
-  margin: 0;
-  color: #555;
+  padding: var(--space-md) 0;
 }
 
 .page__header,
 .page__main,
 .page__sidebar,
 .page__footer {
-  padding: 1rem;
-  margin-bottom: 1rem;
+  padding: var(--space-md);
+  margin-bottom: var(--space-md);
   border: 1px solid #ddd;
-  background: #ffffff;
+  background-color: white;
 }
 
 .nav {
   display: flex;
-  gap: 1rem;
+  gap: var(--space-md);
 }
 
 .nav__link {
-  color: #1a4fd6;
+  color: var(--color-primary);
   text-decoration: none;
+  text-transform: uppercase;
 }
 
 .nav__link:hover,
@@ -57,46 +69,31 @@ body {
   text-decoration: underline;
 }
 
-.schedule {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.schedule caption {
-  margin-bottom: 0.5rem;
-  font-weight: bold;
-}
-
-.schedule th,
-.schedule td {
-  padding: 0.5rem;
-  border: 1px solid #ddd;
-  text-align: left;
-}
-
 .form {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: var(--space-sm);
   max-width: 420px;
 }
 
 .form input,
 .form select {
-  padding: 0.5rem;
+  padding: var(--space-sm);
   border: 1px solid #ccc;
+  border-radius: var(--radius-md);
 }
 
 .button {
-  padding: 0.6rem 1rem;
-  margin-top: 0.5rem;
+  padding: var(--space-sm) var(--space-md);
+  margin-top: var(--space-sm);
   border: none;
-  background: #1a4fd6;
-  color: #fff;
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary);
+  color: white;
   cursor: pointer;
 }
 
 .button:hover,
 .button:focus {
-  background: #143da8;
+  background-color: var(--color-accent);
 }

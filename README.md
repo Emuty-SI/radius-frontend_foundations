@@ -1,17 +1,5 @@
-# Task 1 — Setup, Semantic HTML and Box Model
+# Task 2 — Colors, Typography and Styling Architecture
 
-## Commands used
+Difference between em and rem: em is relative to the font size of its parent or current element, while rem is always relative to the root html element's font size.
 
-mkdir -p 0x05-css/devmeet/css
-mkdir -p 0x05-css/task-1
-touch 0x05-css/devmeet/index.html
-touch 0x05-css/devmeet/register.html
-touch 0x05-css/devmeet/css/base.css
-touch 0x05-css/task-1/README.md
-git add .
-git commit -m "Task 1: semantic pages and base CSS"
-git push
-
-## What box-sizing: border-box changes
-
-It makes an element's specified width and height include its padding and border, so the total size stays predictable instead of growing when padding or borders are added.
+Why tokens are named by role (--color-primary) and not by value: Naming tokens by role keeps the design system semantic and easy to maintain, so the actual color value can be changed in one place without editing every CSS file.
